@@ -1,0 +1,9 @@
+# Chỉ dùng khi có VPS/tên miền do BTC quản lý. Thay bằng tên miền thực.
+# Caddy tự quản lý HTTPS, hỗ trợ WebSocket proxy.
+thi.example.org {
+    reverse_proxy 127.0.0.1:8080
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        -Server
+    }
+}
